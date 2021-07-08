@@ -1,1 +1,1 @@
-[Home]
+[Home](github.com/AGSoldier/DrFreezeBot/wiki)
